@@ -1,1 +1,9 @@
-à venir...
+- je peux ajouter une nouvelle fiche sur une base où je suis administrateur
+- je peux éditer le titre d'une fiche
+- je peux éditer le titre d'une base
+- je peux consulter une base dont je suis administrateur
+- je peux consulter une base dont je ne suis pas administrateur
+- je peux consulter une fiche dont je suis administrateur
+- je peux consulter une fiche dont je ne suis pas administrateur
+- je peux accéder à la page d'accueil
+- je peux chercher "contribution" dans la page d'accueil et j'ai au moins un résultat
